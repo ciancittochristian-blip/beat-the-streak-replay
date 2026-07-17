@@ -1,0 +1,1 @@
+# Beat the Streak Replay\n\nPut final merged files such as `2022_pregame.csv` in the `data` folder.\nDeploy `app.py` with Streamlit Community Cloud.\n
